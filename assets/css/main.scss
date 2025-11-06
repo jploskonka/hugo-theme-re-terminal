@@ -11,15 +11,15 @@ html {
 body {
   margin: 0;
   padding: 0;
-  font-family: 'Fira Code', Monaco, Consolas, Ubuntu Mono, monospace;
+  font-family: 'Lora', Georgia, serif;
   font-size: 1rem;
-  line-height: 1.54;
-  letter-spacing: -0.02em;
+  line-height: 1.7;
+  letter-spacing: 0;
   background-color: var(--background);
   color: var(--color);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  font-feature-settings: "liga", "tnum", "zero", "ss01", "locl";
+  font-feature-settings: "liga", "locl";
   font-variant-ligatures: contextual;
   -webkit-overflow-scrolling: touch;
   -webkit-text-size-adjust: 100%;
