@@ -78,9 +78,15 @@
 
   &-content {
     margin-top: 30px;
-    
-    & a {
-      color: var(--article-link-color);
+
+    a, & a, div a {
+      color: var(--article-link-color) !important;
+      text-decoration: none;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: var(--article-link-hover-color, var(--article-link-color)) !important;
+      }
     }
   }
 
@@ -97,13 +103,14 @@
   }
 
   ul {
-    list-style: none;
+    list-style: disc;
 
-    li:not(:empty):before {
-      content: '-';
-      position: absolute;
-      left: -20px;
-      color: var(--accent);
+    li {
+      color: var(--color);
+
+      &::marker {
+        color: var(--accent);
+      }
     }
   }
 }
