@@ -1,3 +1,14 @@
 html:root {
   --accent: #1d1e28;
+
+  // Link colors
+  --article-link-color: #2563eb;
+  --article-link-hover-color: #1d4ed8;
+
+  // Override syntax highlighting colors for better contrast in light theme
+  --syntax-keyword-color: #0066cc;
+  --syntax-string-color: #008000;
+  --syntax-number-color: #cc6600;
+  --syntax-function-color: #9900cc;
+  --syntax-comment-color: #808080;
 }

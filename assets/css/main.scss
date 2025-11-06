@@ -130,11 +130,12 @@ figure {
 code, kbd {
   font-family: 'Fira Code', Monaco, Consolas, Ubuntu Mono, monospace !important;
   font-feature-settings: normal;
-  background: color-mix(in srgb, var(--accent), transparent 80%);
-  color: var(--accent);
-  padding: 1px 6px;
+  background: rgba(0, 0, 0, 0.05);
+  color: #c7254e;
+  padding: 2px 6px;
   margin: 0 2px;
-  font-size: .95rem;
+  font-size: .9rem;
+  border-radius: 3px;
 
   code, kbd {
     background: transparent;
