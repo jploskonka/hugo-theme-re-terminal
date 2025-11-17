@@ -88,17 +88,35 @@
         color: var(--article-link-hover-color, var(--article-link-color)) !important;
       }
     }
+
+    img {
+      width: 125%;
+      max-width: 125%;
+      margin-left: -12.5%;
+      margin-right: -12.5%;
+    }
+
+    figure {
+      width: 125%;
+      max-width: 125%;
+      margin-left: -12.5%;
+      margin-right: -12.5%;
+
+      img {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+      }
+    }
   }
 
   &-cover {
-    border: 20px solid var(--accent);
     background: transparent;
     margin: 40px 0;
-    padding: 20px;
 
     @media (max-width: $phone) {
-      padding: 10px;
-      border-width: 10px;
+      margin: 20px 0;
     }
   }
 
